@@ -1,4 +1,4 @@
-### *Welcome to my study note wiki for the* **Google Data Analytics Professional Certificate**
+## *Welcome to my study note wiki for the* **Google Data Analytics Professional Certificate**
 
 ### [My Certificate URL](https://www.coursera.org/account/accomplishments/professional-cert/W4Q4V9JECJ5Q)
 ![](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~W4Q4V9JECJ5Q/CERTIFICATE_LANDING_PAGE~W4Q4V9JECJ5Q.jpeg)
